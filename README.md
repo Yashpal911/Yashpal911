@@ -1,33 +1,19 @@
 # Aspiring AI Engineer | Python | LangChain | RAG | LLMs
 
-I'm a Computer Science graduate interested in building intelligent applications powered by Large Language Models and AI.
+Computer Science graduate with professional web development experience, currently exploring Generative AI and building LLM-powered applications.
 
-I have professional experience in web development and am currently expanding my expertise in Python, LangChain, and Generative AI.
+- 🔭 Currently working on **RAG and LangChain**
+- 🌱 Exploring **Agentic AI and LLM applications**
+- 💻 Experienced with **React, Next.js and JavaScript**
 
-- 🔭 Currently exploring **Retrieval-Augmented Generation (RAG)**
-- 🌱 Learning **LangChain, LLMs, and Agentic AI**
-- 💻 Interested in building practical AI-powered applications
-- ⚡ Background in React, Next.js, JavaScript, and web development
+### Tech Stack
 
----
+**AI/ML:** Python · LangChain · RAG · Ollama · Groq · Streamlit
 
-### 🛠️ Tech Stack
+**Development:** JavaScript · React · Next.js · Tailwind CSS · PHP
 
-**Languages**
+**Databases & Tools:** MongoDB · MySQL · Git · GitHub
 
-Python · JavaScript · HTML · CSS · PHP
+### Connect
 
-**AI & LLM Development**
-
-LangChain · RAG · Ollama · Groq · Streamlit
-
-**Web Development**
-
-React · Next.js · Tailwind CSS · Laravel
-
-**Databases & Tools**
-
-MongoDB · MySQL · Git · GitHub · VS Code
-
----
-I'm always interested in learning, building, and connecting with people working in AI and software engineering.
+[LinkedIn](https://www.linkedin.com/in/yashpal-singh-b6397a25a) · [Portfolio](https://uihaven.in) · [GitHub](https://github.com/Yashpal911)
