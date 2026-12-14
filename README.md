@@ -1,16 +1,13 @@
-# Aspiring AI Engineer | Python | LangChain | RAG | LLMs
+# Software Engineer | Gen AI & Full-Stack
 
-Computer Science graduate with professional web development experience, currently exploring Generative AI and building LLM-powered applications.
+Software Engineer with two years of professional experience building production web applications in JavaScript, Node.js, and PHP. Built an LLM-powered agent in Python with LangChain that decides when to call external tools and answers with live data. Interested in building and improving LLM-driven products used by real people. Seeking a Gen AI Engineer role.
 
-- 🔭 Currently working on **RAG and LangChain**
-- 🌱 Exploring **Agentic AI and LLM applications**
-- 💻 Experienced with **React, Next.js and JavaScript**
 
 ### Tech Stack
 
-**AI/ML:** Python · LangChain · RAG · Ollama · Groq · Streamlit
+**AI/ML:** Python · LangChain · LangGraph · RAG · LLM · AI Agents · Ollama · Groq · Streamlit
 
-**Development:** JavaScript · React · Next.js · Tailwind CSS · PHP
+**Development:** JavaScript · React · Next.js · Tailwind CSS · PHP · Node
 
 **Databases & Tools:** MongoDB · MySQL · Git · GitHub
 
