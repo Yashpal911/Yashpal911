@@ -1,7 +1,5 @@
 
-# Software Developer
-
-## Full-Stack Web · Backend · Generative AI
+# Software Developer | Full-Stack Web · Backend · Generative AI
 
 **Software Developer** with **nearly two years of professional experience** building, testing, debugging, and maintaining production web applications.  
 **B.Tech in Computer Science & Engineering**, with strong frontend engineering skills and growing expertise in backend development, databases, and Generative AI.
